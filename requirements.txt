@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-core
+langgraph
+supabase
+python-dotenv
+PyPDF2
+python-docx
